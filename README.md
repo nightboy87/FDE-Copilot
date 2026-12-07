@@ -103,17 +103,27 @@ flowchart LR
 核对已有成果、列出未解决问题及优先任务，不修改现有成果。
 ```
 
-## 兼容性与验证状态
+## 系统要求与兼容性
 
-| 宿主或环境 | 0.6.2 状态 |
+FDE Copilot 目前提供 Windows x64 发行版，使用你已有的 AI Agent 和大模型，无需额外购买模型 API 或安装 Python 环境。
+
+| Agent | 支持状态 |
 |---|---|
-| WorkBuddy / Windows x64 | 已完成同设备独立工作区自然语言安装、授权和业务体验 |
-| Codex / Windows x64 | 项目级布局及本地工具工程验证；自然语言体验未验证 |
-| Claude Code / Windows x64 | 同上 |
-| OpenClaw / Windows x64 | 同上 |
-| Linux、macOS、ARM64、其他宿主 | 当前发行包不支持 |
+| WorkBuddy | 推荐，已完成实际安装与使用验证 |
+| Codex | 实验性支持 |
+| Claude Code | 实验性支持 |
+| OpenClaw | 实验性支持 |
+| 其他 Agent | 暂未适配 |
 
-真实跨会话、跨阶段体验在 RC1 WorkBuddy 上取得支持证据；正式签名版已完成安装与另一业务场景的评估调用。第二台实体设备及所有模型组合尚未完成验收。Evaluation 与 Learning 是提供的专业能力，但未在上述端到端体验中完整走通。
+**运行要求：**
+
+- Windows x64 操作系统。
+- Agent 具备本地文件读写与终端命令执行能力。
+- 有效的 FDE Copilot 体验许可证。
+
+Linux、macOS 及 ARM64 平台暂不支持。
+
+如果你正在使用其他 Agent，或者在安装与使用过程中遇到兼容性问题，欢迎通过 GitHub Issues 提交反馈，帮助我们完善后续版本。
 
 ## 隐私、授权与使用边界
 
@@ -131,3 +141,18 @@ flowchart LR
 - [公开体验许可条款](LICENSE.zh-CN.md) · [版本记录](CHANGELOG.md) · [安全反馈](SECURITY.md)
 
 本仓库是产品展示、文档与反馈入口，不公开核心源码。不要在公开 Issue 提交设备请求、许可证、客户数据或密钥。预览版不保证业务收益或输出准确性。
+
+## 关于作者
+
+**[nightboy87](https://github.com/nightboy87) · 棱镜 PrismAI**
+
+独立开发者，企业信息化与 AI 应用落地实践者，持续探索如何将大语言模型、Agent、专家知识与工程化方法应用于真实业务场景。
+
+FDE Copilot 源于我在企业 AI 应用实践中反复遇到的一个问题：技术能力在快速进步，但如何识别真正值得解决的业务问题、选择合适的技术路线，并证明最终产生了业务价值，仍然缺少一套可复用的工作方法。
+
+我希望通过 FDE Copilot，把这些专业方法和实践经验转化为普通 AI Agent 可以使用、能够持续改进的专业能力。
+
+这是一个由我独立发起和维护的个人项目，目前处于公开体验阶段。我欢迎来自不同领域的真实使用反馈，也希望它能够在实践中不断成长。
+
+- GitHub：[nightboy87](https://github.com/nightboy87)
+- 联系邮箱：[jt870104@gmail.com](mailto:jt870104@gmail.com)
