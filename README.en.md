@@ -104,17 +104,27 @@ review the existing artifacts, and identify open issues and priorities.
 Do not modify the existing deliverables.
 ```
 
-## Compatibility and validation status
+## System Requirements & Compatibility
 
-| Host or environment | Version 0.6.2 status |
+FDE Copilot is currently available for Windows x64. It works with your existing AI agent and language model, with no additional model API subscription or system Python installation required.
+
+| Agent | Support Status |
 |---|---|
-| WorkBuddy / Windows x64 | Natural-language installation, licensing, and business use tested in an isolated workspace on the same device |
-| Codex / Windows x64 | Project layout and local-tool engineering tests; natural-language use not validated |
-| Claude Code / Windows x64 | Same engineering validation scope |
-| OpenClaw / Windows x64 | Same engineering validation scope |
-| Linux, macOS, ARM64, other hosts | Not supported by this distribution |
+| WorkBuddy | Recommended — installation and practical use tested |
+| Codex | Experimental support |
+| Claude Code | Experimental support |
+| OpenClaw | Experimental support |
+| Other agents | Not yet supported |
 
-Cross-session and cross-stage WorkBuddy exercises produced supporting evidence on RC1; the final signed build completed installation and a separate business assessment. A second physical device and all model combinations have not been validated. Evaluation and Learning are included capabilities but were not exercised end to end in the cited product experience.
+**Requirements:**
+
+- Windows x64 operating system.
+- An AI agent with local filesystem and terminal access.
+- A valid FDE Copilot trial license.
+
+Linux, macOS, and ARM64 platforms are not currently supported.
+
+If you use another agent or encounter compatibility issues, please share your experience through GitHub Issues to help improve future releases.
 
 ## Privacy, licensing, and boundaries
 
@@ -132,3 +142,18 @@ Cross-session and cross-stage WorkBuddy exercises produced supporting evidence o
 - [Public Preview License](LICENSE) · [Changelog](CHANGELOG.md) · [Security guidance](SECURITY.md)
 
 This repository is a product showcase, documentation and feedback channel; core source code is not public. Never post device requests, licenses, customer data or keys in public issues. Preview quality and business outcomes are not guaranteed.
+
+## About the Author
+
+**[nightboy87](https://github.com/nightboy87) · PrismAI**
+
+An independent developer and practitioner in enterprise IT and AI adoption, exploring how large language models, AI agents, expert knowledge, and engineering practices can be applied to real-world business problems.
+
+FDE Copilot grew out of a recurring challenge I encountered in enterprise AI adoption: while technology advances rapidly, identifying the right business problems, choosing appropriate solutions, and demonstrating measurable business value still require a more systematic and reusable approach.
+
+With FDE Copilot, I aim to turn professional methodologies and practical experience into capabilities that AI agents can use and that can evolve through real-world feedback.
+
+This is an independently initiated and maintained personal project, currently in public preview. Feedback from users across different industries and business scenarios is particularly welcome.
+
+- GitHub: [nightboy87](https://github.com/nightboy87)
+- Contact: [jt870104@gmail.com](mailto:jt870104@gmail.com)
