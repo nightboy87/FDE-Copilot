@@ -6,7 +6,7 @@
 
 ![Version](https://img.shields.io/badge/version-0.6.2-orange) ![Platform](https://img.shields.io/badge/platform-Windows%20x64-lightgrey) ![Type](https://img.shields.io/badge/type-Agent%20Skill-purple) ![License](https://img.shields.io/badge/license-Proprietary-lightgrey) ![Status](https://img.shields.io/badge/status-Public%20Preview-orange)
 
-[简体中文](README.md) · [Installation](docs/QUICKSTART.en.md) · [Example](examples/supplier-invoice.en.md) · [Free 30-day trial](docs/TRIAL-LICENSE.en.md) · [FAQ](docs/FAQ.en.md)
+[简体中文](README.md) · [Download](https://github.com/nightboy87/FDE-Copilot/releases/tag/v0.6.2) · [Installation](docs/QUICKSTART.en.md) · [Example](examples/supplier-invoice.en.md) · [Free 30-day trial](docs/TRIAL-LICENSE.en.md) · [FAQ](docs/FAQ.en.md)
 
 **FDE Copilot** is a professional Agent Skill suite for enterprise AI delivery. Inspired by the work of a Forward Deployed Engineer (FDE), it brings opportunity assessment, technology-neutral decision-making, minimum viable validation, project governance, and organizational learning into your existing AI agent.
 
