@@ -130,7 +130,7 @@ If you use another agent or encounter compatibility issues, please share your ex
 
 - FDE tools and project files operate within an authorized local workspace. No FDE-operated cloud service or extra model key is required.
 - Your host may transmit business content to its model provider. Local tools do not imply an entirely offline workflow; follow your organization's policies and host/model settings.
-- Licenses bind the device, release identity, and validity period. Follow the distribution instructions for renewal and recovery. There is no remote revocation guarantee or absolute protection against copying or reverse engineering.
+- Licenses are tied to the device, product release, and validity period. If you need more time to evaluate the product, contact the maintainer using the trial application guide.
 - Respect user authorization, business approvals, data governance, and organizational security. Advice and structural checks do not replace factual verification.
 
 ## Public Preview and feedback
