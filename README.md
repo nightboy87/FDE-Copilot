@@ -6,7 +6,7 @@
 
 ![Version](https://img.shields.io/badge/version-0.6.2-orange) ![Platform](https://img.shields.io/badge/platform-Windows%20x64-lightgrey) ![Type](https://img.shields.io/badge/type-Agent%20Skill-purple) ![License](https://img.shields.io/badge/license-Proprietary-lightgrey) ![Status](https://img.shields.io/badge/status-Public%20Preview-orange)
 
-[English](README.en.md) · [安装指南](docs/QUICKSTART.md) · [演示案例](examples/supplier-invoice.md) · [免费30天体验](docs/TRIAL-LICENSE.md) · [常见问题](docs/FAQ.md)
+[English](README.en.md) · [下载体验版](https://github.com/nightboy87/FDE-Copilot/releases/tag/v0.6.2) · [安装指南](docs/QUICKSTART.md) · [演示案例](examples/supplier-invoice.md) · [免费30天体验](docs/TRIAL-LICENSE.md) · [常见问题](docs/FAQ.md)
 
 **FDE Copilot** 是面向企业 AI 应用落地的专业 Agent Skill（智能体技能）套件，借鉴 FDE（Forward Deployed Engineer，前沿部署工程师）的工作方式，把业务机会评估、技术中立决策、最小可行验证、项目治理与经验沉淀融入现有 AI Agent。
 
