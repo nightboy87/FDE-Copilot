@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+- name: Trial license / 体验授权
+  url: https://github.com/nightboy87/FDE-Copilot/blob/main/docs/TRIAL-LICENSE.md
+  about: Email applications only / 仅通过邮件申请
+- name: Security / 安全反馈
+  url: https://github.com/nightboy87/FDE-Copilot/blob/main/SECURITY.md
+  about: Private reports only / 私下报告

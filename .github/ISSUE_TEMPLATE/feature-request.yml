@@ -1,0 +1,28 @@
+name: Feature request / 功能建议
+description: Suggest improvements / 提出改进建议
+body:
+- type: markdown
+  attributes:
+    value: 'Do not post device requests, licenses, keys or sensitive data. License
+      requests and sensitive reports: jt870104@gmail.com. / 不要公开设备请求、许可证、密钥或敏感数据。授权申请和敏感反馈请发邮件。'
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem / 问题
+    description: Which task or scenario is difficult? / 哪项任务遇到困难？
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed improvement / 建议
+    description: Expected behavior and benefit / 预期行为和收益
+  validations:
+    required: true
+- type: checkboxes
+  id: privacy
+  attributes:
+    label: Privacy / 隐私
+    options:
+    - label: I removed sensitive information / 我已移除敏感信息
+      required: true
