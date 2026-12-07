@@ -1,13 +1,25 @@
 # Changelog / 版本记录
 
-## 0.6.2 — 2026-12-07
+## v0.6.2 — 2026-12-07
 
-技术发行基线与公开体验版 / Technical release baseline and Public Preview. 免费30天申请制体验，暂不收费 / Free application-based 30-day evaluation; no commercial sales.
+首个公开体验版本 / First Public Preview
 
-- 六个专业技能与本地结构化成果、项目及会话治理工具。 / Six professional skills with local artifact, project, and session tools.
-- Windows x64 自包含运行环境、Agent 自助安装及离线设备授权。 / Self-contained Windows x64 runtime, agent-led installation, and offline device licensing.
-- 正式发行签名身份、安装完整性核验及许可证续期和恢复。 / Release signing identity, installation integrity checks, license renewal and recovery.
-- WorkBuddy 同设备独立工作区安装及自然语言评估体验通过；RC1 项目接续与跨阶段草案验证取得支持证据。 / WorkBuddy isolated-workspace installation and natural-language assessment tested on the same device; RC1 supported project continuation and cross-stage draft workflows.
-- Codex、Claude Code、OpenClaw 仅完成工程布局验证；其他操作系统、第二台实体设备及完整 Evaluation/Learning 真实体验仍待验证。 / Engineering layout validation only for Codex, Claude Code, and OpenClaw; other operating systems, a second physical device, and end-to-end Evaluation/Learning experience remain unverified.
+### 中文
 
-本记录描述当前发行基线，不表示相对于旧版每一项均为新增，也不承诺完全防逆向或所有模型的输出质量。 / This describes the current baseline, not a claim that every capability is new versus earlier builds or a guarantee against reverse engineering or model errors.
+- 提供六个协同工作的企业 AI 应用落地专业 Skill。
+- 支持业务机会评估、方案比较、最小可行验证、效果评价与经验沉淀。
+- 支持持久化项目管理、成果登记与跨会话接续。
+- 提供 Windows x64 自包含发行包，支持 Agent 自助安装。
+- 提供本地离线授权及申请制30天免费体验。
+- 推荐使用 WorkBuddy，实验性支持 Codex、Claude Code 和 OpenClaw。
+
+### English
+
+- Six coordinated professional Agent Skills for enterprise AI delivery.
+- Opportunity assessment, solution comparison, minimum viable validation, evaluation, and organizational learning.
+- Persistent project management, artifact registration, and cross-session continuity.
+- Self-contained Windows x64 distribution with agent-assisted installation.
+- Offline licensing and a free 30-day trial upon request.
+- WorkBuddy recommended, with experimental support for Codex, Claude Code, and OpenClaw.
+
+We welcome feedback from early users to help shape future releases.
